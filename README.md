@@ -17,9 +17,9 @@ Welcome to my repository where I am solving all the **CSES Problem Set** problem
 11. **Sliding Window Problems** - 11/11 - ✅
 12. **Interactive Problems** - 6/6 - ✅
 13. **Bitwise Operations** - 11/11 - ✅
-14. **Construction Problems** - 6/8
+14. **Construction Problems** - 7/8
 15. **Advanced Graph Problems** - 28/28 - ✅
-16. **Counting Problems** - 15/18
+16. **Counting Problems** - 16/18
 17. **Additional Problems I** - 30/30 - ✅
 18. **Additional Problems II** - 25/30
 
