@@ -19,7 +19,7 @@ Welcome to my repository where I am solving all the **CSES Problem Set** problem
 13. **Bitwise Operations** - 11/11 - ✅
 14. **Construction Problems** - 8/8 - ✅
 15. **Advanced Graph Problems** - 28/28 - ✅
-16. **Counting Problems** - 17/18
+16. **Counting Problems** - 18/18 - ✅
 17. **Additional Problems I** - 30/30 - ✅
 18. **Additional Problems II** - 26/30
 
