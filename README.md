@@ -1,6 +1,6 @@
-# CSES Problem Set Solutions in Python 🐍
+# CSES Problem Set Solutions in Python
 
-Welcome to my repository where I am solving all the **CSES Problem Set** problems using **Python**! 🚀 This journey is both to enhance my problem-solving skills and to help others by sharing well-structured solutions.
+Welcome to my repository where I am solving all the **CSES Problem Set** problems using **Python**!
 
 ## 📑 CSES Topics
 
@@ -21,10 +21,9 @@ Welcome to my repository where I am solving all the **CSES Problem Set** problem
 15. **Advanced Graph Problems** - 28/28 - ✅
 16. **Counting Problems** - 18/18 - ✅
 17. **Additional Problems I** - 30/30 - ✅
-18. **Additional Problems II** - 29/30
+18. **Additional Problems II** - 30/30 - ✅
 
-I'll be updating this repo as soon as i complete more problems. There are a total of 400 problems.
-There might be some problems in which, you might need to use Python3 rather than PyPy.
+The repo consists of solution to all 400 CSES problems, with 337 of them in Python, and remaining in Cpp, will complete all in python.
 
 <img width="395" height="63" alt="300-on-CSES" src="https://github.com/user-attachments/assets/0545e707-de1d-4769-bc02-1ae2b608919c" />
 
