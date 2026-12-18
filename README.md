@@ -25,7 +25,7 @@ Welcome to my repository where I am solving all the **CSES Problem Set** problem
 
 The repo consists of solution to all 400 CSES problems, with 337 of them in Python, and remaining in Cpp, will complete all in python.
 
-<img width="395" height="63" alt="300-on-CSES" src="https://github.com/user-attachments/assets/0545e707-de1d-4769-bc02-1ae2b608919c" />
+<img width="501" height="80" alt="image" src="https://github.com/user-attachments/assets/531cad01-63ab-4274-8820-d12370fa3103" />
 
 ## 🏅 Acknowledgements
 
